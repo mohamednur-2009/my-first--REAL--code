@@ -1,0 +1,15 @@
+body {
+    background-color:black;
+}
+h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: antiquewhite;
+    box-sizing:border-box;
+    box-shadow: fuchsia;
+    font-size: larger;
+}
+p {
+    color: brown;
+    font-family: cursive;
+    font-size: large;
+}
